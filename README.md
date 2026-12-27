@@ -60,17 +60,6 @@
 
 网页里的“写祝福”只影响自己的浏览器。如果本机保存过旧寄语，点击“写祝福”中的“恢复默认”，再点“点亮祝福”，即可查看新默认值。
 
-## 发布到 GitHub Pages
-
-1. [创建仓库](https://github.com/new)，可命名为 `galaxy-spring-festival`。使用 GitHub Free 时请选择 **Public**。
-2. 选择上传文件，把 `index.html`、`preview.jpg` 和 `README.md` 放在仓库根目录，提交到 `main`。进入仓库首页应能直接看到这三个文件。若使用其他默认分支，下一步选对应分支。
-3. 进入 **Settings → Pages**。在 **Build and deployment** 下将 **Source** 设为 **Deploy from a branch**。
-4. 选择 **main** 和 **/(root)**，点击 **Save**。部署完成后，在 Pages 页面点击 **Visit site** 即可访问。
-
-若使用建议仓库名，常规项目网址为 `https://你的用户名.github.io/galaxy-spring-festival/`。请以 Pages 页面显示的网址为准。
-
-[GitHub Pages 发布来源说明](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [上传文件说明](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository)
-
 ## 照片与分享
 
 网页将照片保存在本地浏览器的 IndexedDB 中，设置和祝福使用 localStorage。无痕模式、禁用存储或直接打开本地文件时，部分浏览器可能只保留本次内容。背景音乐由你自行选取，只在当前页面播放。
